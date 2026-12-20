@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Lumen Works</title>
+    <meta name="description" content="Get in touch with Lumen Works.">
+    <meta name="theme-color" content="#1d4ed8">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ===== SHARED HEADER (aria-current is on Contact) ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Lumen Works home">
+                <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                    <circle cx="16" cy="16" r="14" fill="#1d4ed8" />
+                    <path d="M16 7a9 9 0 0 0-5 16.5V25h10v-1.5A9 9 0 0 0 16 7z" fill="#fff" />
+                </svg>
+                <span>Lumen Works</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle menu">
+                <span class="bars" aria-hidden="true"></span>
+            </button>
+
+            <nav id="primary-nav" class="nav" aria-label="Primary">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Page banner -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contact us</h1>
+                <p class="lead">Share a few details and we will reply within one business day.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+
+                <!-- ===== CONTACT FORM ===== -->
+                <form id="contact-form" class="form" novalidate aria-labelledby="form-title">
+                    <h2 id="form-title">Send a message</h2>
+                    <div class="field">
+                        <label for="name">Full name <span aria-hidden="true">*</span></label>
+                        <input id="name" name="name" type="text" autocomplete="name" required
+                            aria-describedby="name-error">
+                        <p class="error" id="name-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email address <span aria-hidden="true">*</span></label>
+                        <input id="email" name="email" type="email" autocomplete="email" required
+                            aria-describedby="email-error">
+                        <p class="error" id="email-error" aria-live="polite"></p>
+                    </div>
+
+                    <!-- Optional field: nothing to validate -->
+                    <div class="field">
+                        <label for="topic">Topic</label>
+                        <select id="topic" name="topic">
+                            <option>New project</option>
+                            <option>Accessibility audit</option>
+                            <option>Support</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message <span aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" rows="5" required minlength="10"
+                            aria-describedby="message-error"></textarea>
+                        <p class="error" id="message-error" aria-live="polite"></p>
+                    </div>
+
+                    <button class="btn btn-primary" type="submit">Send message</button>
+                    <p id="form-status" class="status" role="status" tabindex="-1"></p>
+                </form>
+
+                <!-- Secondary contact details (same address as the footer) -->
+                <aside class="contact-info" aria-label="Contact details">
+                    <h2>Other ways to reach us</h2>
+                    <p><strong>Email</strong><br><a href="mailto:hello@lumenworks.example">hello@lumenworks.example</a>
+                    </p>
+                    <p><strong>Phone</strong><br><a href="tel:+10000000000">+1 (000) 000-0000</a></p>
+                    <p><strong>Studio</strong><br>100 Ghatal Street<br>Ghatal, ST 00000</p>
+                    <p><strong>Hours</strong><br>Mon to Fri, 9:00 to 17:00</p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== SHARED FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Lumen Works</p>
+                <p>Digital products that work, for everyone.</p>
+                <ul class="social" aria-label="Social media">
+                    <li><a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM2 9h4v12H2zM9 9h4v2c1-1.6 2.5-2.2 4-2.2 3 0 4 2 4 5V21h-4v-6c0-1.5-.5-2.5-2-2.5S13 13.5 13 15v6H9z" />
+                            </svg></a></li>
+                    <li><a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M12 2a10 10 0 0 0-3 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.8.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9 9 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z" />
+                            </svg></a></li>
+                    <li><a href="#" aria-label="X (Twitter)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M3 3h4.5l5 7L18 3h3l-7.5 8.8L21 21h-4.5l-5.3-7.4L5 21H2l8-9.2z" />
+                            </svg></a></li>
+                </ul>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2 class="footer-title">Quick links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <address>
+                <h2 class="footer-title">Contact</h2>
+                <p><a href="mailto:hello@lumenworks.example">hello@lumenworks.example</a></p>
+                <p><a href="tel:+10000000000">+1 (000) 000-0000</a></p>
+                <p>100 Ghatal Street<br>Ghatal, ST 00000</p>
+            </address>
+        </div>
+        <p class="copyright">&copy; <span id="year">2026</span> Lumen Works. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

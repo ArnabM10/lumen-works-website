@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services | Lumen Works</title>
+    <meta name="description" content="Web design, development, accessibility audits and ongoing support.">
+    <meta name="theme-color" content="#1d4ed8">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ===== SHARED HEADER (aria-current is on Services) ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Lumen Works home">
+                <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+                    <circle cx="16" cy="16" r="14" fill="#1d4ed8" />
+                    <path d="M16 7a9 9 0 0 0-5 16.5V25h10v-1.5A9 9 0 0 0 16 7z" fill="#fff" />
+                </svg>
+                <span>Lumen Works</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle menu">
+                <span class="bars" aria-hidden="true"></span>
+            </button>
+
+            <nav id="primary-nav" class="nav" aria-label="Primary">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" aria-current="page">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Page banner -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Our services</h1>
+                <p class="lead">End-to-end support for your digital product, from strategy to ongoing care.</p>
+            </div>
+        </section>
+
+        <!-- ===== SERVICE CARDS: the .grid class reflows 1 > 2 > 3 columns automatically ===== -->
+        <section class="section" aria-labelledby="services-title">
+            <div class="container">
+                <!-- Visually hidden heading keeps the heading order (h1 > h2 > h3) valid -->
+                <h2 id="services-title" class="visually-hidden">Services list</h2>
+                <div class="grid services">
+
+                    <!-- Icons are inline SVG using currentColor, so CSS controls their colour -->
+                    <article class="card">
+                        <svg class="icon" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <rect x="4" y="6" width="32" height="22" rx="3" fill="none" stroke="currentColor"
+                                stroke-width="3" />
+                            <path d="M14 34h12" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                        <h3>Web design</h3>
+                        <p>Research-led interface design with reusable component libraries.</p>
+                    </article>
+
+                    <article class="card">
+                        <svg class="icon" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <path d="M14 10 4 20l10 10M26 10l10 10-10 10" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <h3>Web development</h3>
+                        <p>Hand-written, standards-based front ends that are quick and easy to maintain.</p>
+                    </article>
+
+                    <article class="card">
+                        <svg class="icon" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="3" />
+                            <path d="M12 21l6 6 11-12" fill="none" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <h3>Accessibility audits</h3>
+                        <p>WCAG 2.1 AA reviews with prioritised, developer-ready fixes.</p>
+                    </article>
+
+                    <article class="card">
+                        <svg class="icon" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <path d="M6 32 16 20l7 6 11-16" fill="none" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <h3>Performance tuning</h3>
+                        <p>Core Web Vitals improvements backed by before-and-after measurements.</p>
+                    </article>
+
+                    <article class="card">
+                        <svg class="icon" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <path d="M8 8h24v18H18l-8 7v-7H8z" fill="none" stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <h3>Content strategy</h3>
+                        <p>Clear structure and plain-language copy that helps visitors act.</p>
+                    </article>
+
+                    <article class="card">
+                        <svg class="icon" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                            <circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="3" />
+                            <path d="M20 4v6M20 30v6M4 20h6M30 20h6" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                        </svg>
+                        <h3>Support &amp; care</h3>
+                        <p>Monthly retainers for updates, monitoring and small improvements.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CALL TO ACTION ===== -->
+        <section class="cta">
+            <div class="container">
+                <h2>Not sure what you need?</h2>
+                <p>Book a free 30-minute call and we will help you scope it.</p>
+                <a class="btn btn-light" href="contact.html">Book a call</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== SHARED FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Lumen Works</p>
+                <p>Digital products that work, for everyone.</p>
+                <ul class="social" aria-label="Social media">
+                    <li><a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM2 9h4v12H2zM9 9h4v2c1-1.6 2.5-2.2 4-2.2 3 0 4 2 4 5V21h-4v-6c0-1.5-.5-2.5-2-2.5S13 13.5 13 15v6H9z" />
+                            </svg></a></li>
+                    <li><a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M12 2a10 10 0 0 0-3 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.8.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9 9 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z" />
+                            </svg></a></li>
+                    <li><a href="#" aria-label="X (Twitter)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor"
+                                    d="M3 3h4.5l5 7L18 3h3l-7.5 8.8L21 21h-4.5l-5.3-7.4L5 21H2l8-9.2z" />
+                            </svg></a></li>
+                </ul>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2 class="footer-title">Quick links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <address>
+                <h2 class="footer-title">Contact</h2>
+                <p><a href="mailto:hello@lumenworks.example">hello@lumenworks.example</a></p>
+                <p><a href="tel:+10000000000">+1 (000) 000-0000</a></p>
+                <p>100 Ghatal Street<br>Ghatal, ST 00000</p>
+            </address>
+        </div>
+        <p class="copyright">&copy; <span id="year">2026</span> Lumen Works. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
