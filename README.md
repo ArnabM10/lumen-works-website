@@ -1,6 +1,6 @@
 # Lumen Works Website
 
-A responsive 4-page company website made with HTML, CSS and JavaScript. It was built as an assignment for [course/subject name].
+A responsive 4-page company website made with HTML, CSS and JavaScript. 
 
 - Live site: https://arnabm10.github.io/lumen-works-website/
 - Repo: https://github.com/ArnabM10/lumen-works-website
